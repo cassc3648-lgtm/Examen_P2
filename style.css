@@ -1,0 +1,44 @@
+ body {
+      padding-top: 70px;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(120deg, #e0f7fa, #e3f2fd);
+    }
+
+    .navbar {
+      background: linear-gradient(90deg, #c073ed, #c073ed);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .portada {
+      min-height: 75vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: #c878d4;
+    }
+
+    .portada h1 {
+      font-size: 3rem;
+      font-weight: 700;
+    }
+
+    .portada .card {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+      padding: 2rem;
+      transition: transform .3s;
+    }
+
+    .portada .card:hover {
+      transform: scale(1.03);
+    }
+
+    footer {
+      background: #e6beff;
+      color: white;
+      text-align: center;
+      padding: 10px 0;
+      margin-top: 50px;
+    }
